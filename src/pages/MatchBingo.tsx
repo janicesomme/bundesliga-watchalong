@@ -19,7 +19,7 @@ const MatchBingo = () => {
             className="mx-auto h-24 sm:h-32 w-auto"
           />
           <p className="text-white text-lg sm:text-xl font-medium">
-            OFFICIAL FUTV SPONSOR SPOTLIGHT
+            OFFICIAL THAT'S FOOTBALL SPONSOR SPOTLIGHT
           </p>
         </div>
 
